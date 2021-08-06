@@ -29,6 +29,7 @@ public class VUMeter extends View {
     static final long ANIMATION_INTERVAL = 70;
     static final int MAX_AMPLITUDE = 32768;
 
+
     static final float MIN_ANGLE = (float) Math.PI * -27 / 100;
     static final float MAX_ANGLE = (float) Math.PI * 127 / 100;
     static final float MIN_DEGREES = radiansToDegrees(MIN_ANGLE);
