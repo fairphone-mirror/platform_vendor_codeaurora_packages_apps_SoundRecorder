@@ -100,6 +100,7 @@
     <string name="no_phonestorage">Phone storage unmounted</string>
     <string name="keyboard">Keyboard</string>
     <string name="file_deleted">File has been deleted!</string>
+    <string name="file_deleting">File is deleting...</string>
     <string name="in_call_record_error">In call record error.</string>
     <!-- Label shown during recording -->
     <string name="recording_now">Recording now ...</string>
