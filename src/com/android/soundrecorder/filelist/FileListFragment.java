@@ -473,6 +473,18 @@ public class FileListFragment extends Fragment {
 //        if (itemRemoved && mAdapter != null) {
 //            mAdapter.removeItem(item);
 //        }
+
+        getActivity().runOnUiThread(new Runnable(){
+            @Override
+            public void run(){
+                if (itemRemoved && mAdapter != null) {
+                    mAdapter.removeItem(item);
+                }
+
+            }
+
+        });
+
     }
 
     private void shareItems(final List<BaseListItem> items) {
