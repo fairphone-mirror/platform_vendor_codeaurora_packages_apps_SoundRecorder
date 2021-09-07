@@ -20,7 +20,6 @@
     <string name="record_your_message" msgid="1583671906691662148">"Spela in ditt meddelande"</string>
     <string name="message_recorded" msgid="381539460921872233">"Meddelandet har spelats in"</string>
     <string name="review_message" msgid="201616012287839474">"Granska meddelande"</string>
-    <string name="recording" msgid="4426791467211376099">"Inspelning"</string>
     <string name="recording_stopped" msgid="1580278719585249612">"Inspelningen stoppades"</string>
     <string name="storage_is_full" msgid="416039755956726221">"Lagringsplatsen är full"</string>
     <string name="max_length_reached" msgid="6398215743584093353">"Maximal längd har uppnåtts"</string>
@@ -40,4 +39,10 @@
     <string name="error_sdcard_access" product="default" msgid="5750308258096153274">"Det går inte att komma åt SD-kortet."</string>
     <string name="error_app_internal" msgid="312884382388702022">"Internt programfel."</string>
     <string name="error_mediadb_new_record" msgid="261714902333432462">"Det gick inte att spara inspelat ljud."</string>
+    <string name="save_dialog_title">Spara inspelning?</string>
+    <string name="recording">Inspelning</string>
+    <string name="rename_dialog_save">SPARA</string>
+    <string name="msg_starting_recording">Starta inspelning</string>
+    <string name="title_please_wait">Vänta...</string>
+    <string name="press_record2">Tryck på Record</string>
 </resources>

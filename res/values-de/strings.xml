@@ -20,7 +20,6 @@
     <string name="record_your_message" msgid="1583671906691662148">"Nachricht aufnehmen"</string>
     <string name="message_recorded" msgid="381539460921872233">"Nachricht aufgezeichnet"</string>
     <string name="review_message" msgid="201616012287839474">"Nachricht erneut anhören"</string>
-    <string name="recording" msgid="4426791467211376099">"Aufnahme"</string>
     <string name="recording_stopped" msgid="1580278719585249612">"Aufnahme beendet"</string>
     <string name="storage_is_full" msgid="416039755956726221">"Speicher ist voll"</string>
     <string name="max_length_reached" msgid="6398215743584093353">"Maximale Länge erreicht"</string>
@@ -40,4 +39,10 @@
     <string name="error_sdcard_access" product="default" msgid="5750308258096153274">"Kein Zugriff auf SD-Karte möglich"</string>
     <string name="error_app_internal" msgid="312884382388702022">"Interner Anwendungsfehler"</string>
     <string name="error_mediadb_new_record" msgid="261714902333432462">"Aufgenommener Audioinhalt kann nicht gespeichert werden."</string>
+    <string name="save_dialog_title">Aufnahme speichern?</string>
+    <string name="recording">Aufnahme</string>
+    <string name="rename_dialog_save">Speichern</string>
+    <string name="msg_starting_recording">Aufnahme starten</string>
+    <string name="title_please_wait">Warten Sie mal...</string>
+    <string name="press_record2">Drücke auf Aufnahme</string>
 </resources>
