@@ -137,6 +137,7 @@
     <string name="dialog_content">This application can\'t work without required permissions. Please grant the permissions in Settings.</string>
     <string name="dialog_button_quit">Quit</string>
     <string name="dialog_button_settings">Settings</string>
+    <string name="sample_prefix">"recording"</string>
 
     <!-- values for c2pa -->
     <string name="back">Back</string>

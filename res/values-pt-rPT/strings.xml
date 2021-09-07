@@ -40,4 +40,6 @@
     <string name="error_sdcard_access" product="default" msgid="5750308258096153274">"Não é possível aceder ao cartão SD."</string>
     <string name="error_app_internal" msgid="312884382388702022">"Erro interno da aplicação."</string>
     <string name="error_mediadb_new_record" msgid="261714902333432462">"Não foi possível guardar o áudio gravado."</string>
+    <string name="action_mode_select_all">"Selecionar tudo"</string>
+    <string name="action_mode_deselect_all">"anular a seleção de todos"</string>
 </resources>

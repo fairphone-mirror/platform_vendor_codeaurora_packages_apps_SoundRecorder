@@ -20,7 +20,6 @@
     <string name="record_your_message" msgid="1583671906691662148">"Registra il messaggio"</string>
     <string name="message_recorded" msgid="381539460921872233">"Messaggio registrato"</string>
     <string name="review_message" msgid="201616012287839474">"Controlla messaggio"</string>
-    <string name="recording" msgid="4426791467211376099">"Registrazione..."</string>
     <string name="recording_stopped" msgid="1580278719585249612">"Registrazione interrotta"</string>
     <string name="storage_is_full" msgid="416039755956726221">"La memoria è piena"</string>
     <string name="max_length_reached" msgid="6398215743584093353">"Lunghezza massima raggiunta"</string>
@@ -40,4 +39,13 @@
     <string name="error_sdcard_access" product="default" msgid="5750308258096153274">"Impossibile accedere alla scheda SD."</string>
     <string name="error_app_internal" msgid="312884382388702022">"Errore interno dell\'applicazione."</string>
     <string name="error_mediadb_new_record" msgid="261714902333432462">"Impossibile salvare l\'audio registrato."</string>
+    <string name="save_dialog_title">Salvare la registrazione? </string>
+    <string name="recording">Registrazione. </string>
+    <string name="rename_dialog_save">Salva</string>
+    <string name="msg_starting_recording">Avvio della registrazione</string>
+    <string name="title_please_wait">Attendere prego...</string>
+    <string name="press_record2">Premere registra</string>
+    <string name="action_mode_select_all">"Seleziona tutto"</string>
+    <string name="action_mode_deselect_all">"Deselezionare tutto"</string>
+    <string name="sample_prefix">"registrazione"</string>
 </resources>
