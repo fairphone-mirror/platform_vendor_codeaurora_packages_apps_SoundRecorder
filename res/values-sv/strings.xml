@@ -43,6 +43,6 @@
     <string name="recording">Inspelning</string>
     <string name="rename_dialog_save">SPARA</string>
     <string name="msg_starting_recording">Starta inspelning</string>
-    <string name="title_please_wait">Vänta...</string>
-    <string name="press_record2">Tryck på Record</string>
+    <string name="title_please_wait">Vänligen vänta...</string>
+    <string name="press_record2">Tryck på Spela in</string>
 </resources>
