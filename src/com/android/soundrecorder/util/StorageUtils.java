@@ -67,7 +67,7 @@ public class StorageUtils {
         try {
             if (context != null) {
                 STORAGE_PATH_EXTERNAL_FILES_DIR = Environment.getExternalStoragePublicDirectory(
-                        Environment.DIRECTORY_MUSIC).getCanonicalPath();
+                        Environment.DIRECTORY_MUSIC).getCanonicalPath() + "/SoundRecord/";
                 Log.d(TAG, "getExternalFilesDirPath =" + STORAGE_PATH_EXTERNAL_FILES_DIR);
             }
         } catch (IOException e) {
