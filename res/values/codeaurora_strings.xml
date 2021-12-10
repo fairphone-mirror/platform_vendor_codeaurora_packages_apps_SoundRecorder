@@ -45,7 +45,7 @@
         <item quantity="other">Delete selected items?</item>
     </plurals>
     <string name="share_title">Share</string>
-    <string name="file_list_activity_label">List of recordings</string>
+    <string name="file_list_activity_label">Recording List</string>
     <string name="file_list_empty">No recordings</string>
     <string name="file_list_FM">FM Recording</string>
     <string name="file_list_call">Call Recording</string>
