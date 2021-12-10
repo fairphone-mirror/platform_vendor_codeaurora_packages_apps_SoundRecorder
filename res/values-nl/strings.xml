@@ -45,4 +45,8 @@
     <string name="msg_starting_recording">Opname starten</string>
     <string name="title_please_wait">Een moment geduld...</string>
     <string name="press_record2">Druk op opnemen</string>
+    <string name="action_mode_selected">%1$d geselecteerd</string>
+    <string name="action_mode_deselect_all">Alles deselecteren</string>
+    <string name="file_list_activity_label">Opname lijst</string>
+    <string name="file_list_empty">Geen opnamen</string>
 </resources>
