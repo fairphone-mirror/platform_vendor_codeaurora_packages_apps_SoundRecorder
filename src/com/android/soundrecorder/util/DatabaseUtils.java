@@ -52,6 +52,7 @@ public class DatabaseUtils {
     public static final String VOLUME_NAME = "external";
     public static final int NOT_FOUND = -1;
     public static final Uri FILE_BASE_URI = Uri.parse("content://media/external/file");
+    public static final Uri FILE_BASE_URI_AUDIO = Uri.parse("content://media/external/audio/media");
     public static final int INVALID_ID = -1;
     private static final Uri AUDIO_FILE_URI = Uri
             .parse("content://media/external/audio/media");
@@ -240,7 +241,7 @@ public class DatabaseUtils {
 
         ContentValues cv = new ContentValues();
         cv.put(MediaStore.Audio.Media.TITLE, title);
-        cv.put(MediaStore.Audio.Media.DISPLAY_NAME, title);
+        // cv.put(MediaStore.Audio.Media.DISPLAY_NAME, title);
         cv.put(MediaStore.Audio.Media.DATA, newFile.getAbsolutePath());
 
         Uri base = MediaStore.Audio.Media.EXTERNAL_CONTENT_URI;
@@ -309,12 +310,28 @@ public class DatabaseUtils {
                 MediaStore.Audio.Media.DATE_MODIFIED, MediaStore.Files.FileColumns.PARENT
         };
 
-        String selection = MediaStore.Audio.Media.DURATION + ">1" + " AND "
-        + MediaStore.Files.FileColumns.DATA + " LIKE "
-                + "\'" + StorageUtils.getPhoneStoragePath()+ "%\'";
+        // String lastPath = StorageUtils.getPhoneStoragePath() + "/%";
 
-        return DatabaseUtils.query(resolver, FILE_BASE_URI, projection, selection.toString(),
-                null, MediaStore.Audio.Media.DATE_MODIFIED + " DESC");
+        // StringBuilder sb = new StringBuilder();
+        // sb.append(MediaStore.Audio.Media.IS_MUSIC + " = ");
+        // android.database.DatabaseUtils.appendEscapedSQLString(sb, "?");
+        // sb.append(" and ");
+        // sb.append(MediaStore.Files.FileColumns.DATA + " like ");
+        //             android.database.DatabaseUtils.appendEscapedSQLString(sb, "?");
+
+        // String selection = sb.toString();
+        // android.util.Log.e("chuanzhui","lastPath = "+lastPath);
+
+        // return DatabaseUtils.query(resolver, MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, projection, selection,
+        //         new String[]{"1",lastPath}, MediaStore.Audio.Media.DATE_MODIFIED + " DESC");
+
+
+        String selection = MediaStore.Audio.Media.IS_MUSIC + "=1" + " AND "
+                  + MediaStore.Files.FileColumns.DATA + " LIKE "
+                  + "\'" + StorageUtils.getPhoneStoragePath()+ "%\'";
+  
+          return DatabaseUtils.query(resolver, MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, null, selection,
+                  null, MediaStore.Audio.Media.DATE_MODIFIED + " DESC");
     }
 
 }

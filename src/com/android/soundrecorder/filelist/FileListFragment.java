@@ -30,12 +30,21 @@
 package com.android.soundrecorder.filelist;
 
 import android.app.AlertDialog;
+import android.app.ProgressDialog;
+
 import android.app.Fragment;
 import android.app.FragmentTransaction;
+import android.content.Context;
 import android.content.DialogInterface;
 import android.content.Intent;
 import android.net.Uri;
+
+import android.os.AsyncTask;
+import android.os.Build;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.HandlerThread;
+import android.os.Message;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import android.view.ActionMode;
@@ -43,10 +52,13 @@ import android.view.LayoutInflater;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
+
 import android.view.ViewGroup;
 import android.widget.Button;
+import android.widget.LinearLayout;
 import android.widget.RelativeLayout;
 import android.widget.Toast;
+import android.widget.TextView;
 
 import com.android.soundrecorder.RenameDialogBuilder;
 import com.android.soundrecorder.actionmode.ActionModeHandler;
@@ -59,6 +71,8 @@ import com.android.soundrecorder.util.DatabaseUtils;
 import com.android.soundrecorder.util.FileUtils;
 import com.android.soundrecorder.util.PermissionUtils;
 import com.android.soundrecorder.util.StorageUtils;
+
+
 
 import java.io.File;
 import java.util.ArrayList;
@@ -81,6 +95,9 @@ public class FileListFragment extends Fragment {
 
     //fix the rename failure when reload adapter during renaming.
     private AlertDialog mRenameDialog;
+
+    private ProgressDialog mProgressDialog;
+    private final int MSG_DISMISS_PROGRESS_DIALOG = 1100;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -353,6 +370,9 @@ public class FileListFragment extends Fragment {
         String message = getResources().getQuantityString(R.plurals.delete_selection_message,
                 items.size());
 
+        BaseListItem[] baseListItems = items.toArray(new BaseListItem[items.size()]);
+
+
         AlertDialog dialog = new AlertDialog.Builder(getContext())
                 .setMessage(message)
                 .setNegativeButton(android.R.string.cancel, null)
@@ -360,12 +380,9 @@ public class FileListFragment extends Fragment {
                         new DialogInterface.OnClickListener() {
                             @Override
                             public void onClick(DialogInterface dialog, int which) {
-                                for (BaseListItem item : items) {
-                                    deleteItem(item);
-                                    if (getPlayer() != null && getPlayer().isItemUsing(item)) {
-                                        getPlayer().onItemDeleted();
-                                    }
-                                }
+
+                                new DeleteRecordingTask().execute(baseListItems);
+
                             }
                         })
                 .create();
@@ -376,13 +393,98 @@ public class FileListFragment extends Fragment {
         }
     }
 
+    private class DeleteRecordingTask extends AsyncTask<BaseListItem,Integer,String>{
+
+        @Override
+        protected void onPreExecute() {
+            showDeletingUi();
+            super.onPreExecute();
+        }
+
+        @Override
+        protected String doInBackground(BaseListItem... items) {
+
+            for (BaseListItem item : items) {
+
+                deleteItem(item);
+                if (getPlayer() != null && getPlayer().isItemUsing(item)) {
+                    getPlayer().onItemDeleted();
+                }
+            }
+            return null;
+        }
+
+        @Override
+        protected void onCancelled() {
+            super.onCancelled();
+            dismissDeletingUi();
+        }
+
+
+        @Override
+        protected void onPostExecute(String s) {
+            super.onPostExecute(s);
+//            mAdapter.notifyDataSetChanged();
+            dismissDeletingUi();
+        }
+    }
+
+    private void showDeletingUi(){
+        Context context = getActivity();
+
+        mProgressDialog = ProgressDialog.show(context,
+                getResources().getString(R.string.file_deleting), getResources().getString(R.string.title_please_wait));
+
+        mProgressDialog.setIndeterminate(true);
+        mProgressDialog.setCancelable(false);
+        mProgressDialog.show();
+
+    }
+
+    private Handler mMsgHandler = new Handler() {
+        @Override
+        public void handleMessage(Message msg) {
+            super.handleMessage(msg);
+            switch (msg.what) {
+                case MSG_DISMISS_PROGRESS_DIALOG:
+                    if (mProgressDialog != null && mProgressDialog.isShowing()) {
+                        mProgressDialog.dismiss();
+                        mProgressDialog = null;
+                    }
+                    break;
+            }
+        }
+    };
+
+
+    private void dismissDeletingUi(){
+        Message msg = Message.obtain();
+        msg.what = MSG_DISMISS_PROGRESS_DIALOG;
+        mMsgHandler.sendMessageDelayed(msg, 600);
+    }
+
+
     private void deleteItem(final BaseListItem item) {
+
+
         File file = new File(item.getPath());
         boolean itemRemoved = FileUtils.deleteFile(file, getContext());
 
-        if (itemRemoved && mAdapter != null) {
-            mAdapter.removeItem(item);
-        }
+//        if (itemRemoved && mAdapter != null) {
+//            mAdapter.removeItem(item);
+//        }
+
+        getActivity().runOnUiThread(new Runnable(){
+            @Override
+            public void run(){
+                if (itemRemoved && mAdapter != null) {
+                    mAdapter.removeItem(item);
+                }
+
+            }
+
+        });
+
     }
 
     private void shareItems(final List<BaseListItem> items) {

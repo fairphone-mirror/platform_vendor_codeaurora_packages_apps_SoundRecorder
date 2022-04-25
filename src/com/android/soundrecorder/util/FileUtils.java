@@ -114,13 +114,17 @@ public class FileUtils {
     public static boolean deleteFile(File file, Context context) {
         boolean ret = false;
         if (file.isDirectory()) {
+
             File[] files = file.listFiles();
             for (File f : files) {
                 // remove all files in folder.
                 deleteFile(f, context);
             }
         }
+
+
         if (file.delete()) {
+
             // update database.
             DatabaseUtils.delete(context, file);
             ret = true;
@@ -148,7 +152,6 @@ public class FileUtils {
         Uri uri = ContentUris.withAppendedId(
                 MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, id);
 
-        Log.d("FileUtils","uriFromFile uri="+uri);
         return uri;
     }
 
