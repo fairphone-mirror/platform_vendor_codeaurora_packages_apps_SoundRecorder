@@ -246,6 +246,51 @@ public class DatabaseUtils {
         resolver.update(base, cv, null, null);
     }
 
+public static void renameFile(Context context, String newName, String displayName) {
+
+    try {
+		Uri extUri = MediaStore.Files.getContentUri(MediaStore.VOLUME_EXTERNAL);
+        Long id = getIdFromDisplayName(context,displayName);
+        ContentResolver contentResolver = context.getContentResolver();
+        Uri mUri = ContentUris.withAppendedId(extUri, id);
+        ContentValues contentValues = new ContentValues();
+
+        contentValues.put(MediaStore.Files.FileColumns.IS_PENDING, 1);
+        contentResolver.update(mUri, contentValues, null, null);
+
+        contentValues.clear();
+        contentValues.put(MediaStore.Files.FileColumns.DISPLAY_NAME, newName);
+        contentValues.put(MediaStore.Files.FileColumns.IS_PENDING, 0);
+        contentResolver.update(mUri, contentValues, null, null);
+        //return true;
+    } catch (Exception ex) {
+        ex.printStackTrace();
+    }
+    //return false;
+}
+
+
+public static Long getIdFromDisplayName(Context context,String displayName) {
+    String[] projection;
+    projection = new String[]{MediaStore.Files.FileColumns._ID};
+
+    // TODO This will break if we have no matching item in the MediaStore.
+	Uri extUri = MediaStore.Files.getContentUri(MediaStore.VOLUME_EXTERNAL);
+    Cursor cursor = context.getContentResolver().query(extUri, projection,
+            MediaStore.Files.FileColumns.DISPLAY_NAME + " LIKE ?", new String[]{displayName}, null);
+    assert cursor != null;
+    cursor.moveToFirst();
+
+    if (cursor.getCount() > 0) {
+        int columnIndex = cursor.getColumnIndex(projection[0]);
+        long fileId = cursor.getLong(columnIndex);
+
+        cursor.close();
+        return fileId;
+    }
+    return null;
+}
+
     public static void delete(Context context, File file) {
         ContentResolver resolver = context.getContentResolver();
         Uri base = MediaStore.Audio.Media.EXTERNAL_CONTENT_URI;

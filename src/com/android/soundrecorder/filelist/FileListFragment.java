@@ -349,7 +349,8 @@ public class FileListFragment extends Fragment {
                         // rename file.
                         File newFile = FileUtils.renameFile(file, newName);
                         // update database.
-                        DatabaseUtils.rename(getContext(), file, newFile, item.getId());
+                        //DatabaseUtils.rename(getContext(), file, newFile, item.getId());
+                        DatabaseUtils.renameFile(getContext(), newName, file.getName());
 
                         item.setPath(newFile.getAbsolutePath());
                         // update list item.
