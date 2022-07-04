@@ -1553,6 +1553,10 @@ public class SoundRecorder extends Activity
      */
     private void updateUi() {
         Resources res = getResources();
+		
+		if(mRecorder == null){
+			return;		
+		}		
 
         switch (mRecorder.state()) {
             case Recorder.IDLE_STATE:
