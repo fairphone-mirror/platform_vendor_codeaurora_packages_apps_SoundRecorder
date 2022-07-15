@@ -60,7 +60,9 @@ public class PermissionUtils extends Activity{
     private static final String REQUEST_PERMISSIONS = "request_permissions";
     private String[] mRequestedPermissons;
     private Intent mPreviousIntent;
-
+	private static final String EXIT_AFTER_RECORD = "exit_after_record";
+	private static final int RESULT_GRANTED = 99;
+	private static final int RESULT_NOT_GRANTED = 100;
 
     private static String[] RECORD_PERMISSIONS = {
             Manifest.permission.READ_PHONE_STATE, Manifest.permission.RECORD_AUDIO,
@@ -107,7 +109,7 @@ public class PermissionUtils extends Activity{
             intent.putExtra(PERVIOUS_INTENT, activity.getIntent());
             intent.putExtra(REQUEST_PERMISSIONS, permissions);
             intent.setClass(activity, PermissionUtils.class);
-            activity.startActivity(intent);
+            activity.startActivityForResult(intent,RESULT_GRANTED);
             return true;
         }
     }
@@ -172,12 +174,8 @@ public class PermissionUtils extends Activity{
         }
 
         if(isAllPermissionsGranted) {
-            if (mPreviousIntent != null){
-                Intent intent = new Intent();
-                intent.setClass(this, SoundRecorder.class);
-                startActivity(intent);
-            }
-            finish();
+				setResult(RESULT_GRANTED);
+				finish();
         } else {
             showMissingPermissionDialog();
         }
@@ -204,6 +202,7 @@ public class PermissionUtils extends Activity{
         new DialogInterface.OnClickListener() {
             @Override
             public void onClick(DialogInterface dialog, int which) {
+				setResult(RESULT_NOT_GRANTED);
                 finish();
             }
         });

@@ -271,6 +271,8 @@ public class SoundRecorder extends Activity
 
     private ProgressDialog mProgressDialog;
     private final int MSG_DISMISS_PROGRESS_DIALOG = 1100;
+	private static final int RESULT_GRANTED = 99;
+	private static final int RESULT_NOT_GRANTED = 100;
 
     int mAudioSourceType = MediaRecorderWrapper.AudioSource.MIC;
     int mPhoneCount = 0;
@@ -390,20 +392,27 @@ public class SoundRecorder extends Activity
     @Override
     public void onCreate(Bundle icycle) {
         super.onCreate(icycle);
+        init(icycle);
 
-        if (Build.VERSION.SDK_INT >= 23) {
+		if (Build.VERSION.SDK_INT >= 23) {
             String[] permissions = getOperationPermissionName(OPERATION_RECORD);
             if (PermissionUtils.checkAndRequestPermission(this, permissions)) {
                 Log.e(TAG,"Permission not granted!");
-                finish();
                 return;
             }
         }
 
-        init(icycle);
-
     }
 
+	 @Override
+    protected void onActivityResult(int requestCode, int resultCode,
+            Intent data) {
+            switch (resultCode) {
+            case RESULT_NOT_GRANTED:
+               	finish();
+                break;
+            }
+    }
 
     public void init(Bundle icycle) {
         if (getResources().getBoolean(R.bool.config_storage_path)) {
@@ -435,7 +444,8 @@ public class SoundRecorder extends Activity
 
             mIsGetContentAction = Intent.ACTION_GET_CONTENT.equals(i.getAction());
 
-            mExitAfterRecord = i.getBooleanExtra(EXIT_AFTER_RECORD, mIsGetContentAction);
+			mExitAfterRecord = i.getBooleanExtra(EXIT_AFTER_RECORD, mIsGetContentAction);
+            
             maxDuration = i.getIntExtra(MediaStore.Audio.Media.DURATION, 0);
         }
 
@@ -842,6 +852,7 @@ public class SoundRecorder extends Activity
         mSampleInterrupted = false;
         mRecorder.stop();
         mRecorderProcessed = true;
+
         if (isExists) {
             saveSample(false);
         } else {
@@ -853,7 +864,7 @@ public class SoundRecorder extends Activity
         if (mExitAfterRecord) {
             finish();
             return false;
-        }
+        } 
         return true;
     }
 
