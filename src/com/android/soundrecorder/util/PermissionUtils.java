@@ -101,6 +101,7 @@ public class PermissionUtils extends Activity{
     }
 
     public static boolean checkAndRequestPermission(Activity activity, String[] permissions) {
+
         String[] neededPermissions = checkRequestedPermission(activity, permissions);
         if (neededPermissions.length == 0) {
             return false;

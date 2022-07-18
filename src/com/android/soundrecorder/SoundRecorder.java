@@ -393,7 +393,6 @@ public class SoundRecorder extends Activity
     public void onCreate(Bundle icycle) {
         super.onCreate(icycle);
         init(icycle);
-
 		if (Build.VERSION.SDK_INT >= 23) {
             String[] permissions = getOperationPermissionName(OPERATION_RECORD);
             if (PermissionUtils.checkAndRequestPermission(this, permissions)) {
@@ -411,6 +410,9 @@ public class SoundRecorder extends Activity
             case RESULT_NOT_GRANTED:
                	finish();
                 break;
+			case RESULT_GRANTED:
+				createPhoneStateListener();
+				break;
             }
     }
 
@@ -529,20 +531,31 @@ public class SoundRecorder extends Activity
     @Override
     protected void onResume() {
         super.onResume();
-        // While we're in the foreground, listen for phone state changes.
-        mTelephonyManager = (TelephonyManager) getSystemService(Context.TELEPHONY_SERVICE);
-        for(int i = 0; i < mPhoneCount; i++) {
-            // adapt case: disabled telephony feature or activate card failure
-            SubscriptionManager subscriptionManager = (SubscriptionManager) this
-                    .getSystemService(Context.TELEPHONY_SUBSCRIPTION_SERVICE);
-            int[] subId = subscriptionManager.getSubscriptionIds(i);
-            if (null != mPhoneStateListener[i] && (null != subId && subId.length > 0)) {
-                mTelephonyManager
-                    .createForSubscriptionId(subId[0])
-                    .listen(mPhoneStateListener[i], PhoneStateListener.LISTEN_CALL_STATE);
-            }
-        }
+		createPhoneStateListener();
     }
+
+	private void createPhoneStateListener(){
+		
+		if (Build.VERSION.SDK_INT >= 23) {
+            String[] permissions = getOperationPermissionName(OPERATION_RECORD);
+            if (!PermissionUtils.checkAndRequestPermission(this, permissions)) {
+                // While we're in the foreground, listen for phone state changes.
+				mTelephonyManager = (TelephonyManager) getSystemService(Context.TELEPHONY_SERVICE);
+				for(int i = 0; i < mPhoneCount; i++) {
+				    // adapt case: disabled telephony feature or activate card failure
+				    SubscriptionManager subscriptionManager = (SubscriptionManager) this
+				            .getSystemService(Context.TELEPHONY_SUBSCRIPTION_SERVICE);
+				    int[] subId = subscriptionManager.getSubscriptionIds(i);
+				    if (null != mPhoneStateListener[i] && (null != subId && subId.length > 0)) {
+				        mTelephonyManager
+				            .createForSubscriptionId(subId[0])
+				            .listen(mPhoneStateListener[i], PhoneStateListener.LISTEN_CALL_STATE);
+				    }
+				}
+            }
+        }		
+		
+	}
 
     @Override
     public void onConfigurationChanged(Configuration newConfig) {
