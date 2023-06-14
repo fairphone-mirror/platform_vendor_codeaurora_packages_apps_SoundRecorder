@@ -40,4 +40,10 @@
     <string name="error_sdcard_access" product="default" msgid="5750308258096153274">"Kan geen toegang tot SD-kaart krijgen."</string>
     <string name="error_app_internal" msgid="312884382388702022">"Interne fout app."</string>
     <string name="error_mediadb_new_record" msgid="261714902333432462">"Kan opgenomen audio niet opslaan."</string>
+    <string name="action_mode_selected">%1$d geselecteerd</string>
+    <string name="press_record2">Druk op opnemen</string>
+    <string name="action_mode_deselect_all">Alles deselecteren</string>
+    <string name="title_please_wait">Een moment geduld...</string>
+    <string name="msg_starting_recording">Opname starten</string>
+    <string name="rename_dialog_save">OPSLAAN</string>
 </resources>
