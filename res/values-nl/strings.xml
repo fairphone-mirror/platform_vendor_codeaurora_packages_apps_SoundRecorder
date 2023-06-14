@@ -20,6 +20,7 @@
     <string name="record_your_message" msgid="1583671906691662148">"Je bericht opnemen"</string>
     <string name="message_recorded" msgid="381539460921872233">"Bericht opgenomen"</string>
     <string name="review_message" msgid="201616012287839474">"Bericht controleren"</string>
+    <string name="recording" msgid="4426791467211376099">"Opnemen"</string>
     <string name="recording_stopped" msgid="1580278719585249612">"Opname gestopt"</string>
     <string name="storage_is_full" msgid="416039755956726221">"Opslagruimte is vol"</string>
     <string name="max_length_reached" msgid="6398215743584093353">"Maximumlengte is bereikt"</string>
@@ -28,7 +29,7 @@
     <string name="min_available" msgid="5493947690062988925">"<xliff:g id="MINUTES">%d</xliff:g> min beschikbaar"</string>
     <string name="sec_available" msgid="2297020788861694399">"<xliff:g id="SECONDS">%d</xliff:g>s beschikbaar"</string>
     <string name="accept" msgid="1888285552128743656">"Gereed"</string>
-    <string name="discard" msgid="761613433029406319">"Weggooien"</string>
+    <string name="discard" msgid="761613433029406319">"Annuleren"</string>
     <string name="button_ok" msgid="3004911343723076226">"OK"</string>
     <!-- no translation found for audio_db_title_format (7912182366970749312) -->
     <skip />
@@ -39,16 +40,17 @@
     <string name="error_sdcard_access" product="default" msgid="5750308258096153274">"Kan geen toegang tot SD-kaart krijgen."</string>
     <string name="error_app_internal" msgid="312884382388702022">"Interne fout app."</string>
     <string name="error_mediadb_new_record" msgid="261714902333432462">"Kan opgenomen audio niet opslaan."</string>
-    <string name="save_dialog_title">Opname opslaan?</string>
-    <string name="recording">Opname gestart</string>
-    <string name="rename_dialog_save">OPSLAAN</string>
-    <string name="msg_starting_recording">Opname starten</string>
-    <string name="title_please_wait">Een moment geduld...</string>
-    <string name="press_record2">Druk op opnemen</string>
     <string name="action_mode_selected">%1$d geselecteerd</string>
-    <string name="action_mode_deselect_all">"Alles deselecteren"</string>
-    <string name="file_list_activity_label">Opname lijst</string>
-    <string name="file_list_empty">Geen opnamen</string>
-    <string name="action_mode_select_all">"Alles selecteren"</string>
+    <string name="press_record2">Druk op opnemen</string>
+    <string name="action_mode_deselect_all">Alles deselecteren</string>
+    <string name="title_please_wait">Even geduld alsjeblieft...</string>
+    <string name="msg_starting_recording">De opname wordt gestart</string>
+    <string name="save_dialog_title">Opname opslaan?</string>
+    <string name="folder_name">Opname</string>
     <string name="sample_prefix">"Opname"</string>
+    <string name="rename_dialog_save">Opslaan</string>
+    <string name="file_list_activity_label">Geluidsopnames</string>
+    <string name="file_list_empty">Geen opnames</string>
+    <string name="action_mode_select_all">Alles selecteren</string>
+
 </resources>
