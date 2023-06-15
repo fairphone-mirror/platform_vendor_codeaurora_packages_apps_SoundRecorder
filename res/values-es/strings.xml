@@ -44,4 +44,5 @@
     <string name="title_please_wait">Espere por favor...</string>
     <string name="msg_starting_recording">Iniciar grabación</string>
     <string name="rename_dialog_save">Guardar</string>
+    <string name="save_dialog_title">"¿Guardar la grabación? "</string>
 </resources>
