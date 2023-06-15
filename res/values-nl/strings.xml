@@ -46,4 +46,5 @@
     <string name="title_please_wait">Een moment geduld...</string>
     <string name="msg_starting_recording">Opname starten</string>
     <string name="rename_dialog_save">OPSLAAN</string>
+    <string name="save_dialog_title">Opname opslaan?</string>
 </resources>
