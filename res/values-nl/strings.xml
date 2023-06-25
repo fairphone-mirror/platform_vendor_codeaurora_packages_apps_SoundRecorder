@@ -43,9 +43,8 @@
     <string name="action_mode_selected">%1$d geselecteerd</string>
     <string name="press_record2">Druk op opnemen</string>
     <string name="action_mode_deselect_all">Alles deselecteren</string>
-    <string name="title_please_wait">Even geduld alsjeblieft...</string>
-    <string name="msg_starting_recording">De opname wordt gestart</string>
+    <string name="title_please_wait">Een moment geduld...</string>
+    <string name="msg_starting_recording">Opname starten</string>
     <string name="rename_dialog_save">OPSLAAN</string>
     <string name="save_dialog_title">Opname opslaan?</string>
-    <string name="folder_name">Opname</string>
 </resources>

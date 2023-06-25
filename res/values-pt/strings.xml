@@ -20,7 +20,7 @@
     <string name="record_your_message" msgid="1583671906691662148">"Grave a sua mensagem"</string>
     <string name="message_recorded" msgid="381539460921872233">"Mensagem gravada"</string>
     <string name="review_message" msgid="201616012287839474">"Analisar mensagem"</string>
-    <string name="recording" msgid="4426791467211376099">"A gravar"</string>
+    <string name="recording" msgid="4426791467211376099">"Gravando"</string>
     <string name="recording_stopped" msgid="1580278719585249612">"Gravação interrompida"</string>
     <string name="storage_is_full" msgid="416039755956726221">"O armazenamento está cheio"</string>
     <string name="max_length_reached" msgid="6398215743584093353">"Tamanho máximo atingido"</string>
@@ -45,6 +45,4 @@
     <string name="msg_starting_recording">A iniciar gravação</string>
     <string name="rename_dialog_save">GUARDAR</string>
     <string name="save_dialog_title">Guardar gravação?</string>
-    <string name="folder_name">a gravar</string>
-
 </resources>

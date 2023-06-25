@@ -44,8 +44,7 @@
     <string name="press_record2">Aufnahme drücken</string>
     <string name="action_mode_deselect_all">Alle deselektieren</string>
     <string name="title_please_wait">Bitte warten...</string>
-    <string name="msg_starting_recording">Aufnahme beginnt</string>
+    <string name="msg_starting_recording">Aufnahme starten</string>
     <string name="rename_dialog_save">Speichern</string>
     <string name="save_dialog_title">Aufnahme speichern?</string>
-    <string name="folder_name">Aufnahme</string>
 </resources>

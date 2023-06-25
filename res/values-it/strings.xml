@@ -40,10 +40,9 @@
     <string name="error_sdcard_access" product="default" msgid="5750308258096153274">"Impossibile accedere alla scheda SD."</string>
     <string name="error_app_internal" msgid="312884382388702022">"Errore interno dell\'applicazione."</string>
     <string name="error_mediadb_new_record" msgid="261714902333432462">"Impossibile salvare l\'audio registrato."</string>
-    <string name="press_record2">Premi registrazione</string>
+    <string name="press_record2">Premere registra</string>
     <string name="title_please_wait">Attendere prego...</string>
     <string name="msg_starting_recording">Avvio della registrazione</string>
     <string name="rename_dialog_save">Salva</string>
     <string name="save_dialog_title">Salvare la registrazione? </string>
-    <string name="folder_name">registrazione</string>
 </resources>
