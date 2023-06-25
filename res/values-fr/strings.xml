@@ -20,7 +20,7 @@
     <string name="record_your_message" msgid="1583671906691662148">"Enregistrez votre message"</string>
     <string name="message_recorded" msgid="381539460921872233">"Message enregistré"</string>
     <string name="review_message" msgid="201616012287839474">"Revoir le message"</string>
-    <string name="recording" msgid="4426791467211376099">"Enregistrement audio"</string>
+    <string name="recording" msgid="4426791467211376099">"Enregistrement"</string>
     <string name="recording_stopped" msgid="1580278719585249612">"Enregistrement audio interrompu"</string>
     <string name="storage_is_full" msgid="416039755956726221">"La mémoire est pleine"</string>
     <string name="max_length_reached" msgid="6398215743584093353">"Taille maximale atteinte"</string>
@@ -43,8 +43,9 @@
     <string name="action_mode_selected">%1$d sélectionné</string>
     <string name="press_record2">Appuyez sur Enregistrer</string>
     <string name="action_mode_deselect_all">Désélectionner tout</string>
-    <string name="title_please_wait">"S'il vous plaît, attendez..."</string>
-    <string name="msg_starting_recording">"Démarrer l'enregistrement"</string>
+    <string name="title_please_wait">"Veuillez patienter..."</string>
+    <string name="msg_starting_recording">"Démarrage de l’enregistrement"</string>
     <string name="rename_dialog_save">Sauvegarder</string>
     <string name="save_dialog_title">"Sauvegarder l’enregistrement ?"</string>
+    <string name="folder_name">enregistrement</string>
 </resources>
