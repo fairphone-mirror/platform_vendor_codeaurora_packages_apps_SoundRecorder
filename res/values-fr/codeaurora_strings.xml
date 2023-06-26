@@ -32,7 +32,7 @@
     <!-- Prefix of recording file name, like "Rec", default value is null -->
     <string name="delete_dialog_confirm">Supprimer</string>
     <plurals name="delete_selection_message">
-        <item quantity="one">supprimer l’élément sélectionné?</item>
+        <item quantity="one">"Supprimer l’élément sélectionné?"</item>
         <item quantity="other">Delete selected items?</item>
     </plurals>
     <string name="rename_dialog_save">sauvegarder</string>
