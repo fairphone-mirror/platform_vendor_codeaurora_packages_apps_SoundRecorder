@@ -35,8 +35,4 @@
         <item quantity="one">slet det valgte element?</item>
         <item quantity="other">Delete selected items?</item>
     </plurals>
-    <string name="rename_dialog_save">gem</string>
-    <string name="save_dialog_title">gem optagelse?</string>
-    <string name="action_mode_selected">%1$d valgt</string>
-    <string name="action_mode_deselect_all">fravælg alle</string>
 </resources>

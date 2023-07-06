@@ -43,9 +43,10 @@
     <string name="press_record2">Prima Gravar</string>
     <string name="title_please_wait">Aguarde...</string>
     <string name="msg_starting_recording">A iniciar gravação</string>
-    <string name="rename_dialog_save">GUARDAR</string>
     <string name="save_dialog_title">Guardar gravação?</string>
     <string name="folder_name">a gravar</string>
     <string name="sample_prefix">"a gravar"</string>
-
+    <string name="rename_dialog_save">guardar</string>
+    <string name="action_mode_selected">%1$d selecionado</string>
+    <string name="action_mode_deselect_all">anular a seleção de todos</string>
 </resources>
