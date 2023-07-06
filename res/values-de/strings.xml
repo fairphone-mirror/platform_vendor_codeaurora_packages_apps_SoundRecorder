@@ -48,4 +48,6 @@
     <string name="rename_dialog_save">Speichern</string>
     <string name="save_dialog_title">Aufnahme speichern?</string>
     <string name="folder_name">Aufnahme</string>
+    <string name="sample_prefix">"Aufnahme"</string>
+
 </resources>
