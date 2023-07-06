@@ -48,4 +48,6 @@
     <string name="rename_dialog_save">OPSLAAN</string>
     <string name="save_dialog_title">Opname opslaan?</string>
     <string name="folder_name">Opname</string>
+    <string name="sample_prefix">"Opname"</string>
+
 </resources>

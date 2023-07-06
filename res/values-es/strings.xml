@@ -46,4 +46,6 @@
     <string name="rename_dialog_save">Guardar</string>
     <string name="save_dialog_title">"¿Guardar la grabación? "</string>
     <string name="folder_name">grabación</string>
+    <string name="sample_prefix">"grabación"</string>
+
 </resources>

@@ -46,5 +46,6 @@
     <string name="rename_dialog_save">SPARA</string>
     <string name="save_dialog_title">Spara inspelning?</string>
     <string name="folder_name">spelar in</string>
+    <string name="sample_prefix">"spelar in"</string>
 
 </resources>

@@ -46,5 +46,6 @@
     <string name="rename_dialog_save">GEM</string>
     <string name="save_dialog_title">Gemme optagelse?</string>
     <string name="folder_name">optagelse</string>
+    <string name="sample_prefix">"optagelse"</string>
 
 </resources>
