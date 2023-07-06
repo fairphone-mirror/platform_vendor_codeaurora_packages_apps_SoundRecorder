@@ -35,8 +35,4 @@
         <item quantity="one">radera valt objekt?</item>
         <item quantity="other">Delete selected items?</item>
     </plurals>
-    <string name="rename_dialog_save">spara</string>
-    <string name="save_dialog_title">sparar inspelning?</string>
-    <string name="action_mode_selected">%1$d vald</string>
-    <string name="action_mode_deselect_all">avmarkera alla</string>
 </resources>

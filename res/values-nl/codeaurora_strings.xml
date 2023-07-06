@@ -35,8 +35,4 @@
         <item quantity="one">Het geselecteerde item verwijderen?</item>
         <item quantity="other">Delete selected items?</item>
     </plurals>
-    <string name="rename_dialog_save">Opslaan</string>
-    <string name="save_dialog_title">Opname opslaan?</string>
-    <string name="action_mode_selected">%1$d geselecteerd</string>
-    <string name="action_mode_deselect_all">Alles deselecteren</string>
 </resources>
