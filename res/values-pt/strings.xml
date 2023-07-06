@@ -40,7 +40,7 @@
     <string name="error_sdcard_access" product="default" msgid="5750308258096153274">"Não é possível acessar o cartão SD."</string>
     <string name="error_app_internal" msgid="312884382388702022">"Erro interno do app."</string>
     <string name="error_mediadb_new_record" msgid="261714902333432462">"Não foi possível salvar o áudio gravado."</string>
-    <string name="press_record2">Prima Gravar</string>
+    <string name="press_record2">"prima \"gravar\""</string>
     <string name="title_please_wait">Aguarde...</string>
     <string name="msg_starting_recording">A iniciar gravação</string>
     <string name="save_dialog_title">Guardar gravação?</string>
