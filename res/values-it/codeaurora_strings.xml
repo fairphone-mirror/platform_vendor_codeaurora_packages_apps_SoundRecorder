@@ -35,8 +35,4 @@
         <item quantity="one">"Elimina l’elemento selezionato?"</item>
         <item quantity="other">Delete selected items?</item>
     </plurals>
-    <string name="rename_dialog_save">Salva</string>
-    <string name="save_dialog_title">Salva la registrazione?</string>
-    <string name="action_mode_selected">%1$d selezionato</string>
-    <string name="action_mode_deselect_all">deselezionare tutto</string>
 </resources>

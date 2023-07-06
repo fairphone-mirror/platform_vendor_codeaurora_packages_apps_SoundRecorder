@@ -43,9 +43,10 @@
     <string name="press_record2">Tryk på optag</string>
     <string name="title_please_wait">Vent venligst...</string>
     <string name="msg_starting_recording">Start af optagelse</string>
-    <string name="rename_dialog_save">GEM</string>
-    <string name="save_dialog_title">Gemme optagelse?</string>
     <string name="folder_name">optagelse</string>
     <string name="sample_prefix">"optagelse"</string>
-
+    <string name="rename_dialog_save">gem</string>
+    <string name="save_dialog_title">Gem optagelse?</string>
+    <string name="action_mode_selected">%1$d valgt</string>
+    <string name="action_mode_deselect_all">fravælg alle</string>
 </resources>

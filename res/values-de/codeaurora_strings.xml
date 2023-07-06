@@ -35,9 +35,4 @@
         <item quantity="one">Ausgewähltes Element löschen?</item>
         <item quantity="other">Delete selected items?</item>
     </plurals>
-    <string name="rename_dialog_save">Speichern</string>
-    <string name="save_dialog_title">Aufnahme speichern?</string>
-    <string name="action_mode_selected">%1$d gelöscht</string>
-    <string name="action_mode_deselect_all">Auswahl für alle aufheben</string>
-
 </resources>

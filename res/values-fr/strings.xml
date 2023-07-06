@@ -42,12 +42,11 @@
     <string name="error_mediadb_new_record" msgid="261714902333432462">"Impossible de sauvegarder le fichier audio enregistré."</string>
     <string name="action_mode_selected">%1$d sélectionné</string>
     <string name="press_record2">Appuyez sur Enregistrer</string>
-    <string name="action_mode_deselect_all">Désélectionner tout</string>
     <string name="title_please_wait">"Veuillez patienter..."</string>
     <string name="msg_starting_recording">"Démarrage de l’enregistrement"</string>
     <string name="rename_dialog_save">Sauvegarder</string>
     <string name="save_dialog_title">"Sauvegarder l’enregistrement ?"</string>
     <string name="folder_name">enregistrement</string>
     <string name="sample_prefix">"enregistrement"</string>
-
+    <string name="action_mode_deselect_all">Tout désélectionner</string>
 </resources>

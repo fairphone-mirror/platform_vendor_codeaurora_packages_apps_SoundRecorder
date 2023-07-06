@@ -35,8 +35,4 @@
         <item quantity="one">eliminar o item selecionado?</item>
         <item quantity="other">Delete selected items?</item>
     </plurals>
-    <string name="rename_dialog_save">guardar</string>
-    <string name="save_dialog_title">guardar gravação?</string>
-    <string name="action_mode_selected">%1$d selecionado</string>
-    <string name="action_mode_deselect_all">anular a seleção de todos</string>
 </resources>

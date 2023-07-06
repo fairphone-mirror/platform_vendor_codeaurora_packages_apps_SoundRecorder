@@ -47,5 +47,6 @@
     <string name="save_dialog_title">Salvare la registrazione? </string>
     <string name="folder_name">registrazione</string>
     <string name="sample_prefix">"registrazione"</string>
-
+    <string name="action_mode_selected">%1$d selezionato</string>
+    <string name="action_mode_deselect_all">deselezionare tutto</string>
 </resources>
