@@ -49,4 +49,5 @@
     <string name="folder_name">Opname</string>
     <string name="sample_prefix">"Opname"</string>
     <string name="rename_dialog_save">Opslaan</string>
+    <string name="file_list_activity_label">Opname lijst</string>
 </resources>

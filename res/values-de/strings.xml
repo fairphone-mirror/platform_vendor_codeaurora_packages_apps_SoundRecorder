@@ -49,4 +49,5 @@
     <string name="sample_prefix">"Aufnahme"</string>
     <string name="action_mode_selected">%1$d gelöscht</string>
     <string name="action_mode_deselect_all">Auswahl für alle aufheben</string>
+    <string name="file_list_activity_label">Aufnahmeliste</string>
 </resources>

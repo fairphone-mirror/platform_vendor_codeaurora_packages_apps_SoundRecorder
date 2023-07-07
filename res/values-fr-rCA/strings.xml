@@ -42,4 +42,5 @@
     <string name="error_mediadb_new_record" msgid="261714902333432462">"Impossible de sauvegarder le fichier audio enregistré."</string>
     <string name="action_mode_selected">%1$d sélectionné</string>
     <string name="action_mode_deselect_all">Désélectionner tout</string>
+    <string name="file_list_activity_label">Liste des enregistrements</string>
 </resources>

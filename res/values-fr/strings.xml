@@ -49,4 +49,5 @@
     <string name="folder_name">enregistrement</string>
     <string name="sample_prefix">"enregistrement"</string>
     <string name="action_mode_deselect_all">Tout désélectionner</string>
+    <string name="file_list_activity_label">Liste des enregistrements</string>
 </resources>
