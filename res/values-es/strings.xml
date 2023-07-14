@@ -49,4 +49,6 @@
     <string name="save_dialog_title">"guardar grabación?"</string>
     <string name="action_mode_selected">%1$d seleccionado</string>
     <string name="action_mode_deselect_all">deseleccionar todo</string>
+    <string name="file_list_activity_label">lista de grabación</string>
+
 </resources>

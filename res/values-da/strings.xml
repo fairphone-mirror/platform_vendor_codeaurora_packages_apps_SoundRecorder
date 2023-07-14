@@ -49,4 +49,5 @@
     <string name="save_dialog_title">Gem optagelse?</string>
     <string name="action_mode_selected">%1$d valgt</string>
     <string name="action_mode_deselect_all">fravælg alle</string>
+    <string name="file_list_activity_label">Optagelsesliste</string>
 </resources>
