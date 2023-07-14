@@ -49,4 +49,5 @@
     <string name="save_dialog_title">Sparar inspelning?</string>
     <string name="action_mode_selected">%1$d vald</string>
     <string name="action_mode_deselect_all">avmarkera alla</string>
+    <string name="file_list_activity_label">inspelningslista</string>
 </resources>
