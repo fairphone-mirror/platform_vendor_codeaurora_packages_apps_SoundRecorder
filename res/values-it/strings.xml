@@ -49,4 +49,6 @@
     <string name="sample_prefix">"registrazione"</string>
     <string name="action_mode_selected">%1$d selezionato</string>
     <string name="action_mode_deselect_all">deselezionare tutto</string>
+    <string name="file_list_activity_label">Elenco registrazioni</string>
+
 </resources>
