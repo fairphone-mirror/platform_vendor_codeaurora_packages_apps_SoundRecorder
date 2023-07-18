@@ -50,4 +50,5 @@
     <string name="sample_prefix">"Opname"</string>
     <string name="rename_dialog_save">Opslaan</string>
     <string name="file_list_activity_label">Geluidsopnames</string>
+    <string name="file_list_empty">Geen opnamen</string>
 </resources>
