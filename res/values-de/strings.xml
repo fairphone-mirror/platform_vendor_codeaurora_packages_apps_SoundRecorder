@@ -50,5 +50,7 @@
     <string name="action_mode_selected">%1$d gelöscht</string>
     <string name="action_mode_deselect_all">Auswahl für alle aufheben</string>
     <string name="file_list_activity_label">Aufnahmeliste</string>
-    <string name="file_list_empty">Keine Aufnahmen</string>
+    <string name="file_list_empty">Keine Aufnahme</string>
+    <string name="action_mode_select_all">Alle auswählen</string>
+
 </resources>

@@ -30,9 +30,10 @@
 
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- Prefix of recording file name, like "Rec", default value is null -->
+    <string name="rename_dialog_title">Alterar Nome</string>
     <string name="delete_dialog_confirm">eliminar</string>
     <plurals name="delete_selection_message">
-        <item quantity="one">eliminar o item selecionado?</item>
-        <item quantity="other">Delete selected items?</item>
+        <item quantity="one">"Eliminar item selecionado?"</item>
+        <item quantity="other">"Eliminar itens selecionados?"</item>
     </plurals>
 </resources>
