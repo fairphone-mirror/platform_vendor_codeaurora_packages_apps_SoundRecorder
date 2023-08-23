@@ -45,4 +45,6 @@
     <string name="msg_starting_recording">Starta inspelning</string>
     <string name="title_please_wait">Vänligen vänta...</string>
     <string name="press_record2">Tryck på Spela in</string>
+    <string name="action_mode_select_all">"Välj alla"</string>
+    <string name="action_mode_deselect_all">"avmarkera alla"</string>
 </resources>

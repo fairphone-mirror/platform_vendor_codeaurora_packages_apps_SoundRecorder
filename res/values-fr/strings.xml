@@ -49,4 +49,6 @@
     <string name="action_mode_deselect_all">Désélectionner tout</string>
     <string name="file_list_activity_label">Liste des enregistrements</string>
     <string name="file_list_empty">Aucun enregistrement</string>
+    <string name="action_mode_select_all">"Tout sélectionner"</string>
+    <string name="action_mode_deselect_all">"Tout désélectionner"</string>
 </resources>

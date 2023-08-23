@@ -45,4 +45,6 @@
     <string name="msg_starting_recording">Iniciar grabación</string>
     <string name="title_please_wait">Espere por favor...</string>
     <string name="press_record2">Presiona Grabar</string>
+    <string name="action_mode_select_all">"Seleccionar todo"</string>
+    <string name="action_mode_deselect_all">"deseleccionar todo"</string>
 </resources>
