@@ -46,7 +46,6 @@
     <string name="title_please_wait">"S'il vous plaît, attendez..."</string>
     <string name="press_record2">Appuyez sur Enregistrer</string>
     <string name="action_mode_selected">%1$d sélectionné</string>
-    <string name="action_mode_deselect_all">Désélectionner tout</string>
     <string name="file_list_activity_label">Liste des enregistrements</string>
     <string name="file_list_empty">Aucun enregistrement</string>
     <string name="action_mode_select_all">"Tout sélectionner"</string>
