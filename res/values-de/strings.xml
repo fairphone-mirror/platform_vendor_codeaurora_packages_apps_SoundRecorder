@@ -45,7 +45,7 @@
     <string name="msg_starting_recording">Aufnahme starten</string>
     <string name="title_please_wait">Bitte warten...</string>
     <string name="press_record2">Aufnahme drücken</string>
-    <string name="action_mode_selected">%1$d ausgewählt</string>
+    <string name="action_mode_selected">%1$d gelöscht</string>
     <string name="action_mode_deselect_all">"Auswahl für alle aufheben"</string>
     <string name="file_list_activity_label">Aufnahmeliste</string>
     <string name="file_list_empty">Keine Aufnahmen</string>
