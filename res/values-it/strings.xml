@@ -47,4 +47,5 @@
     <string name="press_record2">Premere registra</string>
     <string name="action_mode_select_all">"Seleziona tutto"</string>
     <string name="action_mode_deselect_all">"Deselezionare tutto"</string>
+    <string name="sample_prefix">"registrazione"</string>
 </resources>

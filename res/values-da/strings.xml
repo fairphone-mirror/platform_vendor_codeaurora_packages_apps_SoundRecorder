@@ -47,4 +47,5 @@
     <string name="press_record2">Tryk optag</string>
     <string name="action_mode_select_all">"Vælg alle"</string>
     <string name="action_mode_deselect_all">"fravælg alle"</string>
+    <string name="sample_prefix">"optagelse"</string>
 </resources>

@@ -47,4 +47,5 @@
     <string name="press_record2">"prima \"gravar\""</string>
     <string name="action_mode_select_all">"Selecionar tudo"</string>
     <string name="action_mode_deselect_all">"anular a seleção de todos"</string>
+    <string name="sample_prefix">"a gravar"</string>
 </resources>

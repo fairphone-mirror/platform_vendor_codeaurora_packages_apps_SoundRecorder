@@ -50,4 +50,5 @@
     <string name="file_list_activity_label">Aufnahmeliste</string>
     <string name="file_list_empty">Keine Aufnahmen</string>
     <string name="action_mode_select_all">"Alle auswählen"</string>
+    <string name="sample_prefix">"Aufnahme"</string>
 </resources>
