@@ -46,4 +46,6 @@
     <string name="rename_dialog_save">Salva</string>
     <string name="save_dialog_title">Salvare la registrazione? </string>
     <string name="folder_name">registrazione</string>
+    <string name="sample_prefix">"registrazione"</string>
+
 </resources>

@@ -48,4 +48,6 @@
     <string name="rename_dialog_save">Sauvegarder</string>
     <string name="save_dialog_title">"Sauvegarder l’enregistrement ?"</string>
     <string name="folder_name">enregistrement</string>
+    <string name="sample_prefix">"enregistrement"</string>
+
 </resources>
