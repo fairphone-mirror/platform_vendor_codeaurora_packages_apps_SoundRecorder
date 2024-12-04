@@ -29,7 +29,7 @@
     <string name="min_available" msgid="5493947690062988925">"<xliff:g id="MINUTES">%d</xliff:g> min beschikbaar"</string>
     <string name="sec_available" msgid="2297020788861694399">"<xliff:g id="SECONDS">%d</xliff:g>s beschikbaar"</string>
     <string name="accept" msgid="1888285552128743656">"Gereed"</string>
-    <string name="discard" msgid="761613433029406319">"Weggooien"</string>
+    <string name="discard" msgid="761613433029406319">"Annuleren"</string>
     <string name="button_ok" msgid="3004911343723076226">"OK"</string>
     <!-- no translation found for audio_db_title_format (7912182366970749312) -->
     <skip />
@@ -40,4 +40,17 @@
     <string name="error_sdcard_access" product="default" msgid="5750308258096153274">"Kan geen toegang tot SD-kaart krijgen."</string>
     <string name="error_app_internal" msgid="312884382388702022">"Interne fout app."</string>
     <string name="error_mediadb_new_record" msgid="261714902333432462">"Kan opgenomen audio niet opslaan."</string>
+    <string name="action_mode_selected">%1$d geselecteerd</string>
+    <string name="press_record2">Druk op opnemen</string>
+    <string name="action_mode_deselect_all">Alles deselecteren</string>
+    <string name="title_please_wait">Even geduld alsjeblieft...</string>
+    <string name="msg_starting_recording">De opname wordt gestart</string>
+    <string name="save_dialog_title">Opname opslaan?</string>
+    <string name="folder_name">Opname</string>
+    <string name="sample_prefix">"Opname"</string>
+    <string name="rename_dialog_save">Opslaan</string>
+    <string name="file_list_activity_label">Geluidsopnames</string>
+    <string name="file_list_empty">Geen opnames</string>
+    <string name="action_mode_select_all">Alles selecteren</string>
+
 </resources>

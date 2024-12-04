@@ -181,4 +181,7 @@
     <string name="import_file">Import File</string>
     <string name="c2pa_invalid_hash">Content credentials cannot be displayed because this file has been edited without signing.</string>
     <string name="c2pa_invalid_signature">Content credentials cannot be displayed because this file has been signed by an unknown source.</string>
+
+    <string name="sample_prefix">"recording"</string>
+
 </resources>
