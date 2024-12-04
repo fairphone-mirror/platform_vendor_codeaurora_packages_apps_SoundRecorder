@@ -44,6 +44,7 @@ import android.media.AudioManager;
 import android.media.AudioManager.OnAudioFocusChangeListener;
 import android.os.Handler;
 import android.os.Message;
+import android.content.res.Resources;
 
 import com.android.soundrecorder.util.FileUtils;
 import com.android.soundrecorder.util.StorageUtils;
@@ -279,7 +280,8 @@ public class Recorder implements MediaRecorder.OnInfoListener {
                 //mSampleFile = createTempFile(prefix, Long.toString(index), extension, sampleDir);
                 mSampleFile = createTempFile(context, prefix+"-", extension, sampleDir);
             } else {
-                prefix = SAMPLE_PREFIX + '-';
+                String sample_prefix = mContext.getResources().getString(R.string.sample_prefix);
+                prefix = sample_prefix + '-';
                 mSampleFile = createTempFile(context, prefix, extension, sampleDir);
             }
         } catch (IOException e) {
