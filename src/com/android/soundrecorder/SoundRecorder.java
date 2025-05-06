@@ -786,16 +786,16 @@ public class SoundRecorder extends Activity
                     new StartRecordingTask().execute(new RecordingParams(
                             MediaRecorderWrapper.OutputFormat.MPEG_4, ".m4a", this,
                             mAudioSourceType, MediaRecorderWrapper.AudioEncoder.AAC));
-                } else if (mSharedPreferences.getBoolean(ConfigUtil.KEY_USE_CUSTOM_CONFIG, false)) {
+                } else if (mSharedPreferences.getBoolean(ConfigUtil.KEY_USE_CUSTOM_CONFIG, true)) {
                     int bitRate = mConfigUtil.getBitRate(
-                            mSharedPreferences.getInt(ConfigUtil.KEY_BITRATE, 0));
+                            mSharedPreferences.getInt(ConfigUtil.KEY_BITRATE, 9));
                     int sampleRate = mConfigUtil.getSampleRate(
-                            mSharedPreferences.getInt(ConfigUtil.KEY_SAMPLE_RATE, 0));
+                            mSharedPreferences.getInt(ConfigUtil.KEY_SAMPLE_RATE, 8));
                     int channel =  mConfigUtil.getChannel(
                             mSharedPreferences.getInt(ConfigUtil.KEY_CHANNEL, 0));
 
                     mConfigUtil.updateConfigs(
-                            mSharedPreferences.getInt(ConfigUtil.KEY_CODEC, 0));
+                            mSharedPreferences.getInt(ConfigUtil.KEY_CODEC, 5));
                     int outputFormat = mConfigUtil.getOutputFormat();
                     String extName = mConfigUtil.getExtName();
                     int codec = mConfigUtil.getCodec();
