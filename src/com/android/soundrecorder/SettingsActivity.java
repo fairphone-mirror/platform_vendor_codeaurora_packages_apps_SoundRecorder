@@ -65,12 +65,12 @@ public class SettingsActivity extends Activity {
 
     private void loadConfig() {
         mUseCustomConfig =
-                mSharedPreferences.getBoolean(ConfigUtil.KEY_USE_CUSTOM_CONFIG, false);
-        mBitRateIndex = mSharedPreferences.getInt(ConfigUtil.KEY_BITRATE, 0);
-        mSampleRatesIndex = mSharedPreferences.getInt(ConfigUtil.KEY_SAMPLE_RATE, 0);
+                mSharedPreferences.getBoolean(ConfigUtil.KEY_USE_CUSTOM_CONFIG, true);
+        mBitRateIndex = mSharedPreferences.getInt(ConfigUtil.KEY_BITRATE, 9);
+        mSampleRatesIndex = mSharedPreferences.getInt(ConfigUtil.KEY_SAMPLE_RATE, 8);
         mChannelIndex = mSharedPreferences.getInt(ConfigUtil.KEY_CHANNEL, 0);
-        mOutputFormatIndex = mSharedPreferences.getInt(ConfigUtil.KEY_OUTPUT_FORMAT, 0);
-        mCodecIndex = mSharedPreferences.getInt(ConfigUtil.KEY_CODEC, 0);
+        mOutputFormatIndex = mSharedPreferences.getInt(ConfigUtil.KEY_OUTPUT_FORMAT, 5);
+        mCodecIndex = mSharedPreferences.getInt(ConfigUtil.KEY_CODEC, 5);
         mC2paEnabled = mSharedPreferences.getBoolean(ConfigUtil.KEY_C2PA_ENABLED, false);
         mBitRatesView.setSelection(mBitRateIndex);
         mSampleRatesView.setSelection(mSampleRatesIndex);

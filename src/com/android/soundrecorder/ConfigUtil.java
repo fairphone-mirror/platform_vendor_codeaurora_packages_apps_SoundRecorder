@@ -39,15 +39,15 @@ public class ConfigUtil {
     private int mCodec = -1;
 
     public String getExtName() {
-        return mExtName == null ? ".amr" : mExtName;
+        return mExtName == null ? ".wav" : mExtName;
     }
 
     public int getOutputFormat() {
-        return mOutputFormat == -1 ? MediaRecorderWrapper.OutputFormat.RAW_AMR : mOutputFormat;
+        return mOutputFormat == -1 ? MediaRecorderWrapper.OutputFormat.WAVE : mOutputFormat;
     }
 
     public int getCodec() {
-        return mCodec == -1 ? MediaRecorderWrapper.AudioEncoder.AMR_NB : mCodec;
+        return mCodec == -1 ? MediaRecorderWrapper.AudioEncoder.LPCM : mCodec;
     }
 
     public void updateConfigs(int index) {
