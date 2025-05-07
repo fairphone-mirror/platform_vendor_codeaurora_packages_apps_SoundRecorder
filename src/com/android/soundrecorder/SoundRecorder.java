@@ -1672,12 +1672,12 @@ public class SoundRecorder extends Activity
                     mStateMessage1.setVisibility(View.INVISIBLE);
                     mStateMessage2.setVisibility(View.VISIBLE);
                     if (true == bSSRSupported) {
-                        mStateMessage2.setText(res.getString(R.string.press_record_ssr));
+                        mStateMessage2.setText(res.getString(R.string.press_record2));
                     } else {
                         boolean enable = Log.isLoggable(
                             VENDOR_SOUNDRECORDER_DEBUG_ENABLE, Log.DEBUG);
                         if (enable) {
-                            mStateMessage2.setText(res.getString(R.string.press_record));
+                            mStateMessage2.setText(res.getString(R.string.press_record2));
                         } else {
                             mStateMessage2.setText(res.getString(R.string.press_record2));
                         }
