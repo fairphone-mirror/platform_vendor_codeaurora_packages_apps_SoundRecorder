@@ -35,7 +35,7 @@ android_app {
         "qti_soundrecorder_wrapper",
         "androidx-constraintlayout_constraintlayout",
         "gson",
-        "vendor.qti.hardware.c2pa-V1-java",
+        "vendor.qti.hardware.c2pa-V1-java-class",
     ],
     required: ["privapp_whitelist_com.android.soundrecorder"],
 
