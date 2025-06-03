@@ -185,4 +185,12 @@
 
     <string name="sample_prefix">"recording"</string>
 
+    <string name="settings_activity_title">"Settings"</string>
+    <string name="settings_activity_c2pa_enabled">"C2PA Enabled"</string>
+    <string name="settings_activity_custom_settings">"Custom Settings"</string>
+    <string name="settings_activity_bitrates">"BitRates"</string>
+    <string name="settings_activity_sample_rate">"Sample rate"</string>
+    <string name="settings_activity_channel">"Channel"</string>
+    <string name="settings_activity_codec">"Codec"</string>
+
 </resources>

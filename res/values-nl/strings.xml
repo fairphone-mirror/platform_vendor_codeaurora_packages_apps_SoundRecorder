@@ -53,4 +53,12 @@
     <string name="file_list_empty">Geen opnames</string>
     <string name="action_mode_select_all">Alles selecteren</string>
 
+    <string name="settings_activity_title">"Instellingen"</string>
+    <string name="settings_activity_c2pa_enabled">"C2PA ingeschakeld"</string>
+    <string name="settings_activity_custom_settings">"Aangepaste instellingen"</string>
+    <string name="settings_activity_bitrates">"Bitrate"</string>
+    <string name="settings_activity_sample_rate">"Samplefrequentie"</string>
+    <string name="settings_activity_channel">"Kanaal"</string>
+    <string name="settings_activity_codec">"Codec"</string>
+
 </resources>
