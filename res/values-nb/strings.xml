@@ -40,4 +40,12 @@
     <string name="error_sdcard_access" product="default" msgid="5750308258096153274">"Får ikke tilgang til SD-kort."</string>
     <string name="error_app_internal" msgid="312884382388702022">"Intern feil ved app."</string>
     <string name="error_mediadb_new_record" msgid="261714902333432462">"Kunne ikke lagre lydopptak."</string>
+
+    <string name="settings_activity_title">"Innstillinger"</string>
+    <string name="settings_activity_c2pa_enabled">"C2PA aktivert"</string>
+    <string name="settings_activity_custom_settings">"Tilpassede innstillinger"</string>
+    <string name="settings_activity_bitrates">"Bithastighet"</string>
+    <string name="settings_activity_sample_rate">"Samplingsfrekvens"</string>
+    <string name="settings_activity_channel">"Kanal"</string>
+    <string name="settings_activity_codec">"Codec"</string>
 </resources>
