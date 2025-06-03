@@ -53,4 +53,12 @@
     <string name="file_list_empty">Sin grabación</string>
     <string name="action_mode_select_all">Seleccionar todo</string>
 
+    <string name="settings_activity_title">"Configuración"</string>
+    <string name="settings_activity_c2pa_enabled">"C2PA activado"</string>
+    <string name="settings_activity_custom_settings">"Configuración personalizada"</string>
+    <string name="settings_activity_bitrates">"Tasa de bits"</string>
+    <string name="settings_activity_sample_rate">"Frecuencia de muestreo"</string>
+    <string name="settings_activity_channel">"Canal"</string>
+    <string name="settings_activity_codec">"Códec"</string>
+
 </resources>

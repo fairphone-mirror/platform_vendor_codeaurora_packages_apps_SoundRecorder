@@ -32,7 +32,7 @@ public class SettingsActivity extends Activity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.settings_activity);
         Utils.setUpEdgeToEdge(this);
-        setTitle("Settings");
+        setTitle(getResources().getString(R.string.settings_activity_title));
         initView();
     }
 

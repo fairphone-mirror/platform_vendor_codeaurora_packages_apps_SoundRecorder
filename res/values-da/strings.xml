@@ -53,4 +53,12 @@
     <string name="file_list_empty">Ingen optagelse</string>
     <string name="action_mode_select_all">Vælg alle</string>
 
+    <string name="settings_activity_title">"Indstillinger"</string>
+    <string name="settings_activity_c2pa_enabled">"C2PA aktiveret"</string>
+    <string name="settings_activity_custom_settings">"Tilpassede indstillinger"</string>
+    <string name="settings_activity_bitrates">"Bithastighed"</string>
+    <string name="settings_activity_sample_rate">"Samplingsfrekvens"</string>
+    <string name="settings_activity_channel">"Kanal"</string>
+    <string name="settings_activity_codec">"Codec"</string>
+
 </resources>

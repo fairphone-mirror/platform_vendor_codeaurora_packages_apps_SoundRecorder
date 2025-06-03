@@ -52,4 +52,12 @@
     <string name="file_list_activity_label">Liste des enregistrements</string>
     <string name="file_list_empty">Aucun enregistrement</string>
     <string name="action_mode_select_all">Tout sélectionner</string>
+
+    <string name="settings_activity_title">"Paramètres"</string>
+    <string name="settings_activity_c2pa_enabled">"C2PA activé"</string>
+    <string name="settings_activity_custom_settings">"Paramètres personnalisés"</string>
+    <string name="settings_activity_bitrates">"Débit binaire"</string>
+    <string name="settings_activity_sample_rate">"Fréquence d’échantillonnage"</string>
+    <string name="settings_activity_channel">"Canal"</string>
+    <string name="settings_activity_codec">"Codec"</string>
 </resources>
