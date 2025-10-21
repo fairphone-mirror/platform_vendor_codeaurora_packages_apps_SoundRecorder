@@ -45,6 +45,7 @@ import com.android.soundrecorder.SoundRecorder;
 
 import java.util.ArrayList;
 import java.util.List;
+import android.view.View;
 
 
 public class PermissionUtils extends Activity{
@@ -75,14 +76,17 @@ public class PermissionUtils extends Activity{
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        setContentView(new View(this));
         mPreviousIntent = (Intent)getIntent().getExtras().get(PERVIOUS_INTENT);
         mRequestedPermissons = getIntent().getStringArrayExtra(REQUEST_PERMISSIONS);
         if (savedInstanceState == null && mRequestedPermissons != null) {
-            String[] neededPermissions =
-                    checkRequestedPermission(PermissionUtils.this, mRequestedPermissons);
-            if (neededPermissions != null && neededPermissions.length != 0) {
-                requestPermissions(neededPermissions, REQUEST_CODE);
-            }
+            getWindow().getDecorView().post(() -> {
+                String[] neededPermissions =
+                        checkRequestedPermission(PermissionUtils.this, mRequestedPermissons);
+                if (neededPermissions != null && neededPermissions.length != 0) {
+                    requestPermissions(neededPermissions, REQUEST_CODE);
+                }
+            });
         }
     }
 
@@ -159,6 +163,11 @@ public class PermissionUtils extends Activity{
     @Override
     public void onRequestPermissionsResult(int requestCode, String[] permissions,
                 int[] grantResults) {
+
+        if(isFinishing() || isDestroyed()){
+            return;
+        }
+
         boolean isAllPermissionsGranted = true;
         if (requestCode != REQUEST_CODE || permissions == null
                 || grantResults == null ||
