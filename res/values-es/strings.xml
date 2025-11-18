@@ -21,6 +21,7 @@
     <string name="message_recorded" msgid="381539460921872233">"Mensaje grabado"</string>
     <string name="review_message" msgid="201616012287839474">"Revisar mensaje"</string>
     <string name="recording" msgid="4426791467211376099">"Grabando..."</string>
+    <string name="recording_paused">"Pausa"</string>
     <string name="recording_stopped" msgid="1580278719585249612">"Grabación detenida"</string>
     <string name="storage_is_full" msgid="416039755956726221">"Espacio insuficiente"</string>
     <string name="max_length_reached" msgid="6398215743584093353">"Duración máxima alcanzada"</string>

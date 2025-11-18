@@ -21,6 +21,7 @@
     <string name="message_recorded" msgid="381539460921872233">"Meddelandet har spelats in"</string>
     <string name="review_message" msgid="201616012287839474">"Granska meddelande"</string>
     <string name="recording" msgid="4426791467211376099">"Spelar in"</string>
+    <string name="recording_paused">"Paus"</string>
     <string name="recording_stopped" msgid="1580278719585249612">"Inspelningen stoppades"</string>
     <string name="storage_is_full" msgid="416039755956726221">"Lagringsplatsen är full"</string>
     <string name="max_length_reached" msgid="6398215743584093353">"Maximal längd har uppnåtts"</string>
